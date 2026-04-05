@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1775340412356,
+    "designId": null,
+    "designName": "Coffee Addict T-Shirt",
+    "platform": "Etsy",
+    "productType": "t-shirt",
+    "price": 22.99,
+    "cost": 8.5,
+    "profit": 14.489999999999998,
+    "currency": "USD",
+    "orderId": "ORD-1775340412356",
+    "status": "completed",
+    "soldAt": "2026-04-04T22:06:52.356Z"
+  },
+  {
+    "id": 1775340412357,
+    "designId": null,
+    "designName": "Plant Mom Mug",
+    "platform": "Etsy",
+    "productType": "t-shirt",
+    "price": 18.99,
+    "cost": 6,
+    "profit": 12.989999999999998,
+    "currency": "USD",
+    "orderId": "ORD-1775340412357",
+    "status": "completed",
+    "soldAt": "2026-04-04T22:06:52.357Z"
+  },
+  {
+    "id": 1775340412357,
+    "designId": null,
+    "designName": "New Mom Gift T-Shirt",
+    "platform": "Redbubble",
+    "productType": "t-shirt",
+    "price": 24.99,
+    "cost": 10,
+    "profit": 14.989999999999998,
+    "currency": "USD",
+    "orderId": "ORD-1775340412357",
+    "status": "completed",
+    "soldAt": "2026-04-04T22:06:52.357Z"
+  },
+  {
+    "id": 1775340412358,
+    "designId": null,
+    "designName": "Nurse Gift Hoodie",
+    "platform": "Shopify",
+    "productType": "t-shirt",
+    "price": 35.99,
+    "cost": 14,
+    "profit": 21.990000000000002,
+    "currency": "USD",
+    "orderId": "ORD-1775340412358",
+    "status": "completed",
+    "soldAt": "2026-04-04T22:06:52.358Z"
+  },
+  {
+    "id": 1775340412358,
+    "designId": null,
+    "designName": "Coffee Addict SVG",
+    "platform": "Etsy",
+    "productType": "t-shirt",
+    "price": 5,
+    "cost": 0,
+    "profit": 5,
+    "currency": "USD",
+    "orderId": "ORD-1775340412358",
+    "status": "completed",
+    "soldAt": "2026-04-04T22:06:52.358Z"
+  }
+]

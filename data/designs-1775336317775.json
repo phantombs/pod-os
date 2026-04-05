@@ -1,0 +1,65 @@
+[
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/pet-text-1775336317774.svg",
+    "filename": "pet-text-1775336317774.svg",
+    "type": "text",
+    "keyword": "pet"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/pet-badge-1775336317774.svg",
+    "filename": "pet-badge-1775336317774.svg",
+    "type": "badge",
+    "keyword": "pet"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/pet-quote-1775336317774.svg",
+    "filename": "pet-quote-1775336317774.svg",
+    "type": "quote",
+    "keyword": "pet"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/fitness-text-1775336317775.svg",
+    "filename": "fitness-text-1775336317775.svg",
+    "type": "text",
+    "keyword": "fitness"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/fitness-badge-1775336317775.svg",
+    "filename": "fitness-badge-1775336317775.svg",
+    "type": "badge",
+    "keyword": "fitness"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/fitness-quote-1775336317775.svg",
+    "filename": "fitness-quote-1775336317775.svg",
+    "type": "quote",
+    "keyword": "fitness"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/coffee-text-1775336317775.svg",
+    "filename": "coffee-text-1775336317775.svg",
+    "type": "text",
+    "keyword": "coffee"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/coffee-badge-1775336317775.svg",
+    "filename": "coffee-badge-1775336317775.svg",
+    "type": "badge",
+    "keyword": "coffee"
+  },
+  {
+    "success": true,
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/coffee-quote-1775336317775.svg",
+    "filename": "coffee-quote-1775336317775.svg",
+    "type": "quote",
+    "keyword": "coffee"
+  }
+]

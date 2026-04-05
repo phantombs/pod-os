@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="url(#g)" stroke-width="5"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Arial Black" font-size="28" fill="#000000">NEW%20MOM%20GIFT</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial" font-size="14" fill="#667eea">PREMIUM QUALITY</text>
+  <text x="200" y="350" text-anchor="middle" font-family="Arial" font-size="10" fill="#999">PRINT ON DEMAND</text>
+</svg>

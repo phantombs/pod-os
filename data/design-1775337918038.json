@@ -1,0 +1,17 @@
+{
+  "niche": "nurse gift",
+  "style": "bold",
+  "template": "badge",
+  "colors": [
+    "blue",
+    "teal",
+    "white"
+  ],
+  "elements": [
+    "stethoscope",
+    "heart",
+    "cross"
+  ],
+  "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/nurse-gift-bold-1775337918035.svg",
+  "generatedAt": "2026-04-04T21:25:18.038Z"
+}

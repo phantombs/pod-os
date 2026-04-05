@@ -1,0 +1,2186 @@
+[
+  {
+    "niche": "new mom gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.514Z"
+  },
+  {
+    "niche": "teacher appreciation gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "nurse gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "dog mom gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "first time mom gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "grandma gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "best friend gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "boss gift",
+    "category": "gift",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 22.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 22.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "coffee addict",
+    "category": "hobby",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "plant mom",
+    "category": "hobby",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "coffee first",
+    "category": "problem",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "new homeowner",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "new puppy",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "new baby",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "first time dad",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "expecting mom",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "newlywed",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "new grad",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "first apartment",
+    "category": "stage",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 20.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 20.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "cancer survivor",
+    "category": "identity",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "proud owner",
+    "category": "identity",
+    "score": 100,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "HR manager",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "project manager",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "software engineer",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "marketing manager",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "physical therapist",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "dental hygienist",
+    "category": "job",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "wine oclock",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "sleep when dead",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "not a morning person",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "stay calm",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "one of those days",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "adulting is hard",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "bills, bills, bills",
+    "category": "problem",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "high",
+    "avgPrice": 17.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "old money aesthetic",
+    "category": "trending",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "clean girl aesthetic",
+    "category": "trending",
+    "score": 95,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      },
+      {
+        "factor": "Trending",
+        "value": "yes",
+        "points": 15
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "warrior",
+    "category": "identity",
+    "score": 90,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "survivor",
+    "category": "identity",
+    "score": 90,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      },
+      {
+        "factor": "Gift potential",
+        "value": "yes",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "accountant",
+    "category": "job",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "veterinarian",
+    "category": "job",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "high",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "high",
+        "points": 15
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "cat dad",
+    "category": "hobby",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "craft beer",
+    "category": "hobby",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "sourdough starter",
+    "category": "hobby",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "vinyl collector",
+    "category": "hobby",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "bird watcher",
+    "category": "hobby",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "champion",
+    "category": "identity",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "official",
+    "category": "identity",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "certified",
+    "category": "identity",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "licensed",
+    "category": "identity",
+    "score": 85,
+    "winPotential": {
+      "label": "🔥 EXCELLENT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 21.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Price",
+        "value": 21.99,
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "brat summer",
+    "category": "trending",
+    "score": 80,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "coastal grandma",
+    "category": "trending",
+    "score": 80,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "tomato girl",
+    "category": "trending",
+    "score": 80,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "that girl",
+    "category": "trending",
+    "score": 80,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "bookworm",
+    "category": "hobby",
+    "score": 75,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "low",
+    "demand": "medium",
+    "avgPrice": 18.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "low",
+        "points": 20
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.515Z"
+  },
+  {
+    "niche": "New York",
+    "category": "geo",
+    "score": 75,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      },
+      {
+        "factor": "Long-tail",
+        "value": "yes",
+        "points": 10
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "renaissance",
+    "category": "trending",
+    "score": 70,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "barbiecore",
+    "category": "trending",
+    "score": 70,
+    "winPotential": {
+      "label": "⭐ GREAT",
+      "color": "🟢"
+    },
+    "competition": "high",
+    "demand": "very high",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "high",
+        "points": 0
+      },
+      {
+        "factor": "Demand",
+        "value": "very high",
+        "points": 20
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Vietnam",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Philippines",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Thailand",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Korea",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Texas",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "Florida",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  },
+  {
+    "niche": "California",
+    "category": "geo",
+    "score": 65,
+    "winPotential": {
+      "label": "👍 GOOD",
+      "color": "🟡"
+    },
+    "competition": "medium",
+    "demand": "medium",
+    "avgPrice": 19.99,
+    "factors": [
+      {
+        "factor": "Competition",
+        "value": "medium",
+        "points": 10
+      },
+      {
+        "factor": "Demand",
+        "value": "medium",
+        "points": 5
+      }
+    ],
+    "seasonalFit": null,
+    "analyzedAt": "2026-04-04T21:20:45.516Z"
+  }
+]

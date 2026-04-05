@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "job": "research",
+      "status": "success",
+      "nichesFound": 64,
+      "topNiche": "new mom gift",
+      "topScore": 100,
+      "duration": 0.118
+    }
+  ],
+  "timestamp": "2026-04-04T22:11:40.915Z"
+}

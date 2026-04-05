@@ -1,0 +1,30 @@
+{
+  "name": "pod-automation",
+  "version": "1.0.0",
+  "description": "POD Automation - Trend Research + AI Design",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "trend": "node src/trendResearch.js",
+    "design": "node src/aiDesign.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "pod",
+    "print-on-demand",
+    "automation",
+    "trends",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^16.3.0",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "google-spreadsheet": "^5.2.0",
+    "openai": "^4.28.0"
+  }
+}

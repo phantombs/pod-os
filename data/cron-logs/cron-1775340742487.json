@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "job": "analyze",
+      "status": "success",
+      "totalSales": 5,
+      "revenue": "107.96",
+      "profit": "69.46",
+      "avgOrderValue": "21.59",
+      "platforms": 3,
+      "insights": [
+        "Best platform: Etsy ($46.98)",
+        "Profit margin: 64.3%",
+        "Top design: Nurse Gift Hoodie (1 sales)"
+      ]
+    }
+  ],
+  "timestamp": "2026-04-04T22:12:22.488Z"
+}

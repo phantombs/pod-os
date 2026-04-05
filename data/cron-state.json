@@ -1,0 +1,38 @@
+{
+  "jobs": {
+    "research": {
+      "name": "Trend Research",
+      "description": "Scan and analyze trending niches",
+      "schedule": "0 6 * * *",
+      "lastRun": "2026-04-04T22:11:40.915Z",
+      "nextRun": null,
+      "status": "idle"
+    },
+    "generate": {
+      "name": "Design Generation",
+      "description": "Generate batch of new designs for testing",
+      "schedule": "0 8 * * *",
+      "lastRun": null,
+      "nextRun": null,
+      "status": "running",
+      "batchSize": 10
+    },
+    "analyze": {
+      "name": "Sales Analysis",
+      "description": "Analyze selling designs and performance",
+      "schedule": "0 20 * * *",
+      "lastRun": "2026-04-04T22:12:22.486Z",
+      "nextRun": null,
+      "status": "idle"
+    },
+    "review": {
+      "name": "Weekly Review",
+      "description": "Weekly performance review and recommendations",
+      "schedule": "0 9 * * 0",
+      "lastRun": null,
+      "nextRun": null,
+      "status": "idle"
+    }
+  },
+  "savedAt": "2026-04-04T22:17:20.902Z"
+}

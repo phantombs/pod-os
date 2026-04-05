@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fd79a8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#ffeaa7"/>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="url(#grad)" stroke-width="4"/>
+  <text x="200" y="190" text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial Black, sans-serif" font-size="28" fill="white">
+    FAMILY
+  </text>
+  <text x="200" y="230" text-anchor="middle" 
+        font-family="Arial, sans-serif" font-size="12" fill="#aaa">
+    PREMIUM QUALITY POD
+  </text>
+  <text x="200" y="340" text-anchor="middle" 
+        font-family="Arial, sans-serif" font-size="10" fill="#666">
+    CUTE STYLE
+  </text>
+</svg>

@@ -1,0 +1,122 @@
+[
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/nature-modern-1775337349343.svg",
+    "filename": "nature-modern-1775337349343.svg",
+    "keyword": "nature",
+    "style": "modern",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.343Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/nature-cute-1775337349343.svg",
+    "filename": "nature-cute-1775337349343.svg",
+    "keyword": "nature",
+    "style": "cute",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.343Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/nature-bold-1775337349343.svg",
+    "filename": "nature-bold-1775337349343.svg",
+    "keyword": "nature",
+    "style": "bold",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.343Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/nature-vintage-1775337349343.svg",
+    "filename": "nature-vintage-1775337349343.svg",
+    "keyword": "nature",
+    "style": "vintage",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.343Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/family-modern-1775337349343.svg",
+    "filename": "family-modern-1775337349343.svg",
+    "keyword": "family",
+    "style": "modern",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/family-cute-1775337349344.svg",
+    "filename": "family-cute-1775337349344.svg",
+    "keyword": "family",
+    "style": "cute",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/family-bold-1775337349344.svg",
+    "filename": "family-bold-1775337349344.svg",
+    "keyword": "family",
+    "style": "bold",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/family-vintage-1775337349344.svg",
+    "filename": "family-vintage-1775337349344.svg",
+    "keyword": "family",
+    "style": "vintage",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/science-modern-1775337349344.svg",
+    "filename": "science-modern-1775337349344.svg",
+    "keyword": "science",
+    "style": "modern",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/science-cute-1775337349344.svg",
+    "filename": "science-cute-1775337349344.svg",
+    "keyword": "science",
+    "style": "cute",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/science-bold-1775337349344.svg",
+    "filename": "science-bold-1775337349344.svg",
+    "keyword": "science",
+    "style": "bold",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  },
+  {
+    "success": true,
+    "type": "svg",
+    "filepath": "/root/.openclaw/workspace/pod-automation/data/designs/science-vintage-1775337349344.svg",
+    "filename": "science-vintage-1775337349344.svg",
+    "keyword": "science",
+    "style": "vintage",
+    "provider": "svg-fallback",
+    "timestamp": "2026-04-04T21:15:49.344Z"
+  }
+]

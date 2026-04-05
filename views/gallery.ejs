@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POD Dashboard - Gallery</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🖼️ Design Gallery</h1>
+      <nav>
+        <a href="/">Dashboard</a>
+        <a href="/niches">Niches</a>
+        <a href="/designs">Designs</a>
+        <a href="/gallery" class="active">Gallery</a>
+      </nav>
+    </header>
+
+    <div class="section">
+      <h2>Generated Designs</h2>
+      
+      <div class="gallery-grid">
+        <% data.recentActivity.forEach(function(item) { %>
+          <div class="gallery-item">
+            <% if (item.type === 'AI') { %>
+              <img src="/images/<%= item.name %>" alt="<%= item.name %>" loading="lazy">
+            <% } else { %>
+              <img src="/designs/<%= item.name %>" alt="<%= item.name %>" loading="lazy">
+            <% } %>
+            <div class="gallery-overlay">
+              <span class="type"><%= item.type %></span>
+              <span class="name"><%= item.name %></span>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+      
+      <% if (data.recentActivity.length === 0) { %>
+        <p class="empty">No designs in gallery. Generate some!</p>
+      <% } %>
+    </div>
+
+    <footer class="footer">
+      <p>Total: <%= data.summary.totalDesigns %> designs</p>
+    </footer>
+  </div>
+</body>
+</html>

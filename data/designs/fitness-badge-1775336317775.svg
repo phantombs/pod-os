@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="white"/>
+  <path d="M0 80 Q200 0 400 80 L400 500 L0 500 Z" fill="url(#badgeGrad)"/>
+  <text x="200" y="150" text-anchor="middle" dominant-baseline="middle"
+        font-family="Georgia, serif" font-size="36" fill="white" font-weight="bold">
+    fitness
+  </text>
+  <text x="200" y="250" text-anchor="middle" 
+        font-family="Arial, sans-serif" font-size="16" fill="#333">
+    EST. 2026
+  </text>
+  <circle cx="200" cy="350" r="50" fill="white" stroke="#f5576c" stroke-width="3"/>
+  <text x="200" y="355" text-anchor="middle" 
+        font-family="Arial Black, sans-serif" font-size="24" fill="#f5576c">
+    ★★★★★
+  </text>
+</svg>

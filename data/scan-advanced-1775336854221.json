@@ -1,0 +1,1024 @@
+{
+  "summary": {
+    "totalNiches": 15,
+    "topNiche": "plants",
+    "seasonalKeywords": [
+      "easter",
+      "spring",
+      "rain",
+      "april fool"
+    ],
+    "generatedAt": "2026-04-04T21:07:34.219Z"
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "niche": "plants",
+      "score": 65,
+      "opportunity": "high",
+      "competition": "🟢",
+      "seasonal": "",
+      "avgPrice": 17.99,
+      "topKeywords": [
+        "plant mom",
+        "plant dad",
+        "houseplant",
+        "plant life",
+        "succulent"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "tote bag",
+        "mug"
+      ]
+    },
+    {
+      "rank": 2,
+      "niche": "nature",
+      "score": 64,
+      "opportunity": "high",
+      "competition": "🟢",
+      "seasonal": "",
+      "avgPrice": 18.99,
+      "topKeywords": [
+        "nature lover",
+        "outdoors",
+        "hiking",
+        "camping",
+        "mountains"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "tote bag",
+        "poster"
+      ]
+    },
+    {
+      "rank": 3,
+      "niche": "science",
+      "score": 63,
+      "opportunity": "high",
+      "competition": "🟢",
+      "seasonal": "",
+      "avgPrice": 20.99,
+      "topKeywords": [
+        "science",
+        "physics",
+        "chemistry",
+        "biology",
+        "astronomy"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "mug",
+        "sticker"
+      ]
+    },
+    {
+      "rank": 4,
+      "niche": "fitness",
+      "score": 59,
+      "opportunity": "low",
+      "competition": "🔴",
+      "seasonal": "🎯",
+      "avgPrice": 24.99,
+      "topKeywords": [
+        "gym life",
+        "fit fam",
+        "no pain no gain",
+        "gains",
+        "workout"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "hoodie",
+        "tank top"
+      ]
+    },
+    {
+      "rank": 5,
+      "niche": "family",
+      "score": 59,
+      "opportunity": "high",
+      "competition": "🟢",
+      "seasonal": "",
+      "avgPrice": 17.99,
+      "topKeywords": [
+        "family",
+        "mom life",
+        "dad jokes",
+        "siblings",
+        "grandma"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "mug",
+        "tote bag"
+      ]
+    },
+    {
+      "rank": 6,
+      "niche": "food",
+      "score": 56,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 17.99,
+      "topKeywords": [
+        "foodie",
+        "chef",
+        "cooking",
+        "delicious",
+        "yummy"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "apron",
+        "mug"
+      ]
+    },
+    {
+      "rank": 7,
+      "niche": "pet",
+      "score": 54,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 18.99,
+      "topKeywords": [
+        "dog mom",
+        "cat dad",
+        "puppy love",
+        "furbaby",
+        "rescue dog"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "mug",
+        "tote bag"
+      ]
+    },
+    {
+      "rank": 8,
+      "niche": "travel",
+      "score": 54,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 19.99,
+      "topKeywords": [
+        "wanderlust",
+        "travel",
+        "adventure",
+        "explore",
+        "vacation"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "tote bag",
+        "pillow"
+      ]
+    },
+    {
+      "rank": 9,
+      "niche": "coffee",
+      "score": 53,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 16.99,
+      "topKeywords": [
+        "coffee lover",
+        "caffeine",
+        "espresso",
+        "latte",
+        "coffee addict"
+      ],
+      "recommendedProducts": [
+        "mug",
+        "t-shirt",
+        "tote bag"
+      ]
+    },
+    {
+      "rank": 10,
+      "niche": "memes",
+      "score": 52,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 16.99,
+      "topKeywords": [
+        "meme",
+        "memes",
+        "dank",
+        "memes daily",
+        "relatable"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "sticker",
+        "mug"
+      ]
+    },
+    {
+      "rank": 11,
+      "niche": "music",
+      "score": 51,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 21.99,
+      "topKeywords": [
+        "music lover",
+        "guitar",
+        "dj",
+        "rock",
+        "hip hop"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "poster",
+        "tote bag"
+      ]
+    },
+    {
+      "rank": 12,
+      "niche": "astrology",
+      "score": 51,
+      "opportunity": "medium",
+      "competition": "🟡",
+      "seasonal": "",
+      "avgPrice": 18.99,
+      "topKeywords": [
+        "zodiac",
+        "astrology",
+        "horoscope",
+        "star sign",
+        "birth chart"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "tote bag",
+        "mug"
+      ]
+    },
+    {
+      "rank": 13,
+      "niche": "anime",
+      "score": 43,
+      "opportunity": "low",
+      "competition": "🔴",
+      "seasonal": "",
+      "avgPrice": 23.99,
+      "topKeywords": [
+        "anime",
+        "manga",
+        "otaku",
+        "anime lover",
+        "japanese"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "hoodie",
+        "poster"
+      ]
+    },
+    {
+      "rank": 14,
+      "niche": "gaming",
+      "score": 42,
+      "opportunity": "low",
+      "competition": "🔴",
+      "seasonal": "",
+      "avgPrice": 22.99,
+      "topKeywords": [
+        "gamer",
+        "gaming",
+        "level up",
+        "press start",
+        "pixel"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "hoodie",
+        "poster"
+      ]
+    },
+    {
+      "rank": 15,
+      "niche": "quotes",
+      "score": 40,
+      "opportunity": "low",
+      "competition": "🔴",
+      "seasonal": "",
+      "avgPrice": 19.99,
+      "topKeywords": [
+        "inspire",
+        "motivation",
+        "success",
+        "dream",
+        "believe"
+      ],
+      "recommendedProducts": [
+        "t-shirt",
+        "mug",
+        "poster"
+      ]
+    }
+  ],
+  "detailed": [
+    {
+      "niche": "plants",
+      "score": 65,
+      "competition": {
+        "score": 3,
+        "color": "🟢",
+        "opportunity": "high"
+      },
+      "opportunity": "high",
+      "keywords": [
+        "plant mom",
+        "plant dad",
+        "houseplant",
+        "plant life",
+        "succulent",
+        "monstera",
+        "plant lady",
+        "green thumb",
+        "indoor plants",
+        "plantgram"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "mug",
+        "pot",
+        "poster"
+      ],
+      "relatedSearches": [
+        "plant",
+        "houseplant",
+        "gardening",
+        "succulent"
+      ],
+      "trend": {
+        "keyword": "plants",
+        "interest": 76,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 17.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:32.134Z"
+    },
+    {
+      "niche": "nature",
+      "score": 64,
+      "competition": {
+        "score": 3,
+        "color": "🟢",
+        "opportunity": "high"
+      },
+      "opportunity": "high",
+      "keywords": [
+        "nature lover",
+        "outdoors",
+        "hiking",
+        "camping",
+        "mountains",
+        "forest",
+        "sunset",
+        "wildlife",
+        "environment",
+        "green"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "poster",
+        "sticker",
+        "hiking gear"
+      ],
+      "relatedSearches": [
+        "nature",
+        "outdoors",
+        "hiking",
+        "camping"
+      ],
+      "trend": {
+        "keyword": "nature",
+        "interest": 70,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 18.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:25.727Z"
+    },
+    {
+      "niche": "science",
+      "score": 63,
+      "competition": {
+        "score": 3,
+        "color": "🟢",
+        "opportunity": "high"
+      },
+      "opportunity": "high",
+      "keywords": [
+        "science",
+        "physics",
+        "chemistry",
+        "biology",
+        "astronomy",
+        "space",
+        "nasa",
+        "lab",
+        "nerd",
+        "geek"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "sticker",
+        "poster",
+        "lab coat"
+      ],
+      "relatedSearches": [
+        "science",
+        "physics",
+        "space",
+        "nasa"
+      ],
+      "trend": {
+        "keyword": "science",
+        "interest": 63,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 20.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:31.065Z"
+    },
+    {
+      "niche": "fitness",
+      "score": 59,
+      "competition": {
+        "score": 1,
+        "color": "🔴",
+        "opportunity": "low"
+      },
+      "opportunity": "low",
+      "keywords": [
+        "gym life",
+        "fit fam",
+        "no pain no gain",
+        "gains",
+        "workout",
+        "bodybuilding",
+        "crossfit",
+        "yoga",
+        "marathon",
+        "personal best"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "water bottle",
+        "cap"
+      ],
+      "relatedSearches": [
+        "gym",
+        "workout",
+        "fitness",
+        "exercise",
+        "training"
+      ],
+      "trend": {
+        "keyword": "fitness",
+        "interest": 70,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 24.99,
+      "seasonalFit": true,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:19.283Z"
+    },
+    {
+      "niche": "family",
+      "score": 59,
+      "competition": {
+        "score": 3,
+        "color": "🟢",
+        "opportunity": "high"
+      },
+      "opportunity": "high",
+      "keywords": [
+        "family",
+        "mom life",
+        "dad jokes",
+        "siblings",
+        "grandma",
+        "grandpa",
+        "family reunion",
+        "mom",
+        "dad",
+        "love"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "tote bag",
+        "pillow",
+        "ornament"
+      ],
+      "relatedSearches": [
+        "family",
+        "mom",
+        "dad",
+        "parenting"
+      ],
+      "trend": {
+        "keyword": "family",
+        "interest": 45,
+        "trend": "stable",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 17.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:27.868Z"
+    },
+    {
+      "niche": "food",
+      "score": 56,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "foodie",
+        "chef",
+        "cooking",
+        "delicious",
+        "yummy",
+        "tasty",
+        "foodporn",
+        "homemade",
+        "recipe",
+        "kitchen"
+      ],
+      "products": [
+        "t-shirt",
+        "apron",
+        "mug",
+        "tote bag",
+        "cutting board"
+      ],
+      "relatedSearches": [
+        "food",
+        "cooking",
+        "chef",
+        "recipe"
+      ],
+      "trend": {
+        "keyword": "food",
+        "interest": 79,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 17.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:23.580Z"
+    },
+    {
+      "niche": "pet",
+      "score": 54,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "dog mom",
+        "cat dad",
+        "puppy love",
+        "furbaby",
+        "rescue dog",
+        "cat life",
+        "dog lover",
+        "adopt dont shop",
+        "pitbull",
+        "golden retriever"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "tote bag",
+        "pillow",
+        "poster"
+      ],
+      "relatedSearches": [
+        "dog",
+        "cat",
+        "pet",
+        "puppy",
+        "kitten",
+        "adoption"
+      ],
+      "trend": {
+        "keyword": "pet",
+        "interest": 69,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 18.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:18.208Z"
+    },
+    {
+      "niche": "travel",
+      "score": 54,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "wanderlust",
+        "travel",
+        "adventure",
+        "explore",
+        "vacation",
+        "road trip",
+        "travelgram",
+        "passport",
+        "backpack",
+        "digital nomad"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "pillow",
+        "sticker",
+        "passport cover"
+      ],
+      "relatedSearches": [
+        "travel",
+        "adventure",
+        "vacation",
+        "explore"
+      ],
+      "trend": {
+        "keyword": "travel",
+        "interest": 71,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 19.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:22.504Z"
+    },
+    {
+      "niche": "coffee",
+      "score": 53,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "coffee lover",
+        "caffeine",
+        "espresso",
+        "latte",
+        "coffee addict",
+        "need coffee",
+        "morning coffee",
+        "coffee first",
+        "barista",
+        "coffee break"
+      ],
+      "products": [
+        "mug",
+        "t-shirt",
+        "tote bag",
+        "coaster",
+        " thermos"
+      ],
+      "relatedSearches": [
+        "coffee",
+        "caffeine",
+        "espresso",
+        "brew"
+      ],
+      "trend": {
+        "keyword": "coffee",
+        "interest": 64,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 16.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:20.347Z"
+    },
+    {
+      "niche": "memes",
+      "score": 52,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "meme",
+        "memes",
+        "dank",
+        "memes daily",
+        "relatable",
+        "funny",
+        "spongebob",
+        "pepe",
+        "stonks",
+        "this is fine"
+      ],
+      "products": [
+        "t-shirt",
+        "sticker",
+        "mug",
+        "poster",
+        "flag"
+      ],
+      "relatedSearches": [
+        "meme",
+        "funny",
+        "humor",
+        "dank"
+      ],
+      "trend": {
+        "keyword": "memes",
+        "interest": 62,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 16.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:29.994Z"
+    },
+    {
+      "niche": "music",
+      "score": 51,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "music lover",
+        "guitar",
+        "dj",
+        "rock",
+        "hip hop",
+        "concert",
+        "vinyl",
+        "spotify",
+        "playlist",
+        "musician"
+      ],
+      "products": [
+        "t-shirt",
+        "poster",
+        "tote bag",
+        "hoodie",
+        "vinyl holder"
+      ],
+      "relatedSearches": [
+        "music",
+        "band",
+        "concert",
+        "festival"
+      ],
+      "trend": {
+        "keyword": "music",
+        "interest": 57,
+        "trend": "stable",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 21.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:24.655Z"
+    },
+    {
+      "niche": "astrology",
+      "score": 51,
+      "competition": {
+        "score": 2,
+        "color": "🟡",
+        "opportunity": "medium"
+      },
+      "opportunity": "medium",
+      "keywords": [
+        "zodiac",
+        "astrology",
+        "horoscope",
+        "star sign",
+        "birth chart",
+        "moon sign",
+        " zodiac sign",
+        "cosmic",
+        "spiritual",
+        "zodiac killer"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "mug",
+        "necklace",
+        "poster"
+      ],
+      "relatedSearches": [
+        "astrology",
+        "zodiac",
+        "horoscope",
+        "star"
+      ],
+      "trend": {
+        "keyword": "astrology",
+        "interest": 56,
+        "trend": "stable",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 18.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:33.218Z"
+    },
+    {
+      "niche": "anime",
+      "score": 43,
+      "competition": {
+        "score": 1,
+        "color": "🔴",
+        "opportunity": "low"
+      },
+      "opportunity": "low",
+      "keywords": [
+        "anime",
+        "manga",
+        "otaku",
+        "anime lover",
+        "japanese",
+        "naruto",
+        "one piece",
+        "dragon ball",
+        "cosplay",
+        "weeb"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "poster",
+        "sticker",
+        "figure stand"
+      ],
+      "relatedSearches": [
+        "anime",
+        "manga",
+        "japanese",
+        "otaku"
+      ],
+      "trend": {
+        "keyword": "anime",
+        "interest": 67,
+        "trend": "rising",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 23.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:28.931Z"
+    },
+    {
+      "niche": "gaming",
+      "score": 42,
+      "competition": {
+        "score": 1,
+        "color": "🔴",
+        "opportunity": "low"
+      },
+      "opportunity": "low",
+      "keywords": [
+        "gamer",
+        "gaming",
+        "level up",
+        "press start",
+        "pixel",
+        "retro gaming",
+        "esports",
+        "controller",
+        "pc master race",
+        "gamer girl"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "poster",
+        "phone case",
+        "mousepad"
+      ],
+      "relatedSearches": [
+        "game",
+        "gaming",
+        "video games",
+        "esports"
+      ],
+      "trend": {
+        "keyword": "gaming",
+        "interest": 60,
+        "trend": "stable",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 22.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:21.420Z"
+    },
+    {
+      "niche": "quotes",
+      "score": 40,
+      "competition": {
+        "score": 1,
+        "color": "🔴",
+        "opportunity": "low"
+      },
+      "opportunity": "low",
+      "keywords": [
+        "inspire",
+        "motivation",
+        "success",
+        "dream",
+        "believe",
+        "positive",
+        "mindset",
+        "grind",
+        "hustle",
+        "live laugh love"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "poster",
+        "pillow",
+        "canvas"
+      ],
+      "relatedSearches": [
+        "quote",
+        "motivation",
+        "inspiration"
+      ],
+      "trend": {
+        "keyword": "quotes",
+        "interest": 49,
+        "trend": "stable",
+        "dataPoints": 30,
+        "estimated": true
+      },
+      "avgPrice": 19.99,
+      "seasonalFit": false,
+      "reddit": null,
+      "analyzedAt": "2026-04-04T21:07:26.803Z"
+    }
+  ]
+}

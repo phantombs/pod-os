@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff0000"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="450" fill="#000000"/>
+  <path d="M0 80 Q200 0 400 80 L400 450 L0 450 Z" fill="url(#g2)"/>
+  <text x="200" y="160" text-anchor="middle" font-family="Georgia" font-size="32" fill="white" font-weight="bold">NURSE%20GIFT</text>
+  <text x="200" y="220" text-anchor="middle" font-family="Arial" font-size="16" fill="#000000">EST. 2026</text>
+  <circle cx="200" cy="300" r="40" fill="#000000" stroke="white" stroke-width="3"/>
+  <text x="200" y="308" text-anchor="middle" font-family="Arial Black" font-size="24" fill="#ff0000">★</text>
+</svg>

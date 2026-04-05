@@ -1,0 +1,225 @@
+{
+  "topNiches": [
+    {
+      "niche": "pet",
+      "keywordCount": 10,
+      "topKeywords": [
+        "dog mom",
+        "cat dad",
+        "puppy love",
+        "furbaby",
+        "rescue dog"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "tote bag",
+        "pillow"
+      ],
+      "seasonal": [
+        "Christmas pet",
+        "Halloween pet"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "fitness",
+      "keywordCount": 10,
+      "topKeywords": [
+        "gym life",
+        "fit fam",
+        "no pain no gain",
+        "gains",
+        "workout"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "water bottle"
+      ],
+      "seasonal": [
+        "New Year fitness",
+        "Summer body"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "coffee",
+      "keywordCount": 10,
+      "topKeywords": [
+        "coffee lover",
+        "caffeine",
+        "espresso",
+        "latte",
+        "coffee addict"
+      ],
+      "products": [
+        "mug",
+        "t-shirt",
+        "tote bag",
+        "coaster"
+      ],
+      "seasonal": [
+        "Pumpkin spice",
+        "Holiday coffee"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "travel",
+      "keywordCount": 10,
+      "topKeywords": [
+        "wanderlust",
+        "travel",
+        "adventure",
+        "explore",
+        "vacation"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "pillow",
+        "sticker"
+      ],
+      "seasonal": [
+        "Summer travel",
+        "Holiday vacation"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "gaming",
+      "keywordCount": 10,
+      "topKeywords": [
+        "gamer",
+        "gaming",
+        "level up",
+        "press start",
+        "pixel"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "poster",
+        "phone case"
+      ],
+      "seasonal": [
+        "Gaming holidays"
+      ],
+      "score": 12
+    }
+  ],
+  "allNiches": [
+    {
+      "niche": "pet",
+      "keywordCount": 10,
+      "topKeywords": [
+        "dog mom",
+        "cat dad",
+        "puppy love",
+        "furbaby",
+        "rescue dog"
+      ],
+      "products": [
+        "t-shirt",
+        "mug",
+        "tote bag",
+        "pillow"
+      ],
+      "seasonal": [
+        "Christmas pet",
+        "Halloween pet"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "fitness",
+      "keywordCount": 10,
+      "topKeywords": [
+        "gym life",
+        "fit fam",
+        "no pain no gain",
+        "gains",
+        "workout"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "tank top",
+        "water bottle"
+      ],
+      "seasonal": [
+        "New Year fitness",
+        "Summer body"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "coffee",
+      "keywordCount": 10,
+      "topKeywords": [
+        "coffee lover",
+        "caffeine",
+        "espresso",
+        "latte",
+        "coffee addict"
+      ],
+      "products": [
+        "mug",
+        "t-shirt",
+        "tote bag",
+        "coaster"
+      ],
+      "seasonal": [
+        "Pumpkin spice",
+        "Holiday coffee"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "travel",
+      "keywordCount": 10,
+      "topKeywords": [
+        "wanderlust",
+        "travel",
+        "adventure",
+        "explore",
+        "vacation"
+      ],
+      "products": [
+        "t-shirt",
+        "tote bag",
+        "pillow",
+        "sticker"
+      ],
+      "seasonal": [
+        "Summer travel",
+        "Holiday vacation"
+      ],
+      "score": 14
+    },
+    {
+      "niche": "gaming",
+      "keywordCount": 10,
+      "topKeywords": [
+        "gamer",
+        "gaming",
+        "level up",
+        "press start",
+        "pixel"
+      ],
+      "products": [
+        "t-shirt",
+        "hoodie",
+        "poster",
+        "phone case"
+      ],
+      "seasonal": [
+        "Gaming holidays"
+      ],
+      "score": 12
+    }
+  ],
+  "analyzedAt": "2026-04-04T20:58:37.773Z"
+}

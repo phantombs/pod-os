@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POD Dashboard - Niches</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🎯 Niche Discovery</h1>
+      <nav>
+        <a href="/">Dashboard</a>
+        <a href="/niches" class="active">Niches</a>
+        <a href="/designs">Designs</a>
+        <a href="/gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <div class="section">
+      <h2>All Discovered Niches (<%= data.niches.length %>)</h2>
+      
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Niche Name</th>
+            <th>Score</th>
+            <th>Competition</th>
+            <th>Demand</th>
+            <th>Avg Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% data.niches.forEach(function(niche, i) { %>
+            <tr>
+              <td><%= i + 1 %></td>
+              <td><strong><%= niche.niche %></strong></td>
+              <td><span class="score <%= niche.score >= 80 ? 'high' : niche.score >= 60 ? 'medium' : 'low' %>"><%= niche.score %></span></td>
+              <td><span class="badge <%= niche.competition %>"><%= niche.competition %></span></td>
+              <td><%= niche.demand || 'N/A' %></td>
+              <td>$<%= niche.avgPrice || 0 %></td>
+              <td><a href="/gallery?generate=<%= encodeURIComponent(niche.niche) %>" class="btn-sm">Generate</a></td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+      
+      <% if (data.niches.length === 0) { %>
+        <p class="empty">No niches found. Run discovery to find winning niches!</p>
+      <% } %>
+    </div>
+
+    <footer class="footer">
+      <p>Total: <%= data.niches.length %> niches</p>
+    </footer>
+  </div>
+</body>
+</html>

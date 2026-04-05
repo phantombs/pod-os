@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POD Dashboard - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>🚀 POD Automation Dashboard</h1>
+      <nav>
+        <a href="/" class="active">Dashboard</a>
+        <a href="/niches">Niches</a>
+        <a href="/designs">Designs</a>
+        <a href="/gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <!-- Stats Cards -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-value"><%= data.summary.totalNiches %></div>
+        <div class="stat-label">Niches Discovered</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🎨</div>
+        <div class="stat-value"><%= data.summary.totalDesigns %></div>
+        <div class="stat-label">Total Designs</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🤖</div>
+        <div class="stat-value"><%= data.summary.aiImages %></div>
+        <div class="stat-label">AI Images</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📄</div>
+        <div class="stat-value"><%= data.summary.svgDesigns %></div>
+        <div class="stat-label">SVG Designs</div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="section">
+      <h2>⚡ Quick Actions</h2>
+      <div class="actions">
+        <button onclick="generateRandom()" class="btn btn-primary">
+          🎲 Generate Random Design
+        </button>
+        <button onclick="refreshData()" class="btn btn-secondary">
+          🔄 Refresh Data
+        </button>
+      </div>
+    </div>
+
+    <!-- Top Niches -->
+    <div class="section">
+      <h2>🏆 Top Winning Niches</h2>
+      <div class="niche-list">
+        <% if (data.niches && data.niches.length > 0) { %>
+          <% data.niches.slice(0, 8).forEach(function(niche) { %>
+            <div class="niche-item">
+              <span class="niche-name"><%= niche.niche %></span>
+              <span class="niche-score">Score: <%= niche.score %></span>
+              <span class="niche-comp <%= niche.competition %>"><%= niche.competition %></span>
+            </div>
+          <% }); %>
+        <% } else { %>
+          <p class="empty">No niches found. Run discovery first.</p>
+        <% } %>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="section">
+      <h2>📝 Recent Activity</h2>
+      <div class="activity-list">
+        <% if (data.recentActivity && data.recentActivity.length > 0) { %>
+          <% data.recentActivity.slice(0, 5).forEach(function(item) { %>
+            <div class="activity-item">
+              <span class="activity-type <%= item.type %>"><%= item.type %></span>
+              <span class="activity-name"><%= item.name %></span>
+            </div>
+          <% }); %>
+        <% } else { %>
+          <p class="empty">No recent activity</p>
+        <% } %>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Last Updated: <%= new Date(data.summary.lastUpdated).toLocaleString() %></p>
+    </footer>
+  </div>
+
+  <script>
+    function generateRandom() {
+      const niches = [<%= data.niches.map(n => "'" + n.niche + "'").join(',') %>];
+      const randomNiche = niches[Math.floor(Math.random() * niches.length)];
+      if (randomNiche) {
+        window.location.href = '/gallery?generate=' + encodeURIComponent(randomNiche);
+      }
+    }
+    function refreshData() {
+      location.reload();
+    }
+  </script>
+</body>
+</html>

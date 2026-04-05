@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#d4edda"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#155724" stroke-width="8"/>
+  <circle cx="200" cy="200" r="130" fill="none" stroke="#155724" stroke-width="2" stroke-dasharray="10,5"/>
+  <text x="200" y="195" text-anchor="middle" font-family="Arial Black" font-size="36" fill="#28a745">PLANT%20MOM</text>
+  <text x="200" y="340" text-anchor="middle" font-family="Arial" font-size="12" fill="#155724">POD QUALITY</text>
+</svg>

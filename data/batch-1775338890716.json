@@ -1,0 +1,23 @@
+{
+  "batchSize": 3,
+  "success": 0,
+  "failed": 3,
+  "results": [
+    {
+      "niche": "coffee addict",
+      "status": "failed",
+      "error": "All retries failed"
+    },
+    {
+      "niche": "plant mom",
+      "status": "failed",
+      "error": "All retries failed"
+    },
+    {
+      "niche": "new mom gift",
+      "status": "failed",
+      "error": "All retries failed"
+    }
+  ],
+  "generatedAt": "2026-04-04T21:41:30.714Z"
+}

@@ -1,0 +1,34 @@
+{
+  "niche": "new mom gift",
+  "checks": [
+    {
+      "check": "Search Volume",
+      "result": 62,
+      "pass": true
+    },
+    {
+      "check": "Competition",
+      "result": 68,
+      "pass": true
+    },
+    {
+      "check": "Price Potential",
+      "result": "$17.99",
+      "pass": false
+    },
+    {
+      "check": "Seasonal Fit",
+      "result": "Year-round",
+      "pass": false
+    },
+    {
+      "check": "Trademark Risk",
+      "result": "LOW",
+      "pass": true
+    }
+  ],
+  "score": 170,
+  "recommendation": "👍 WORTH TRYING - Decent opportunity",
+  "analyzedAt": "2026-04-04T21:20:48.436Z",
+  "estimatedPrice": 17.99
+}
